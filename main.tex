@@ -1,0 +1,64 @@
+\documentclass[10pt]{article}
+
+% page layout and typesetting
+\usepackage[letterpaper, textwidth=5.0in, textheight=9.0in]{geometry}
+\addtolength{\topmargin}{0.2in}
+\usepackage{setspace}
+\setstretch{1.08}
+\sloppy\sloppypar\raggedbottom\frenchspacing
+\pagestyle{myheadings}
+\markright{\sffamily Hogg / Reconstructing movies from \textsl{Gaia} transit images}
+\renewcommand{\paragraph}[1]{\par\medskip\noindent{\textbf{#1}}~---}
+\newcommand{\sectionname}{Section}
+\newcommand{\secref}[1]{\sectionname~\ref{#1}}
+
+% mathematics
+\usepackage{amsmath}
+\usepackage{mathrsfs}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\set}[1]{\mathscr{#1}}
+
+% code and SQL and database entries
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+
+% collaboration communication
+\usepackage{xcolor}             % draft-note colours 
+\newcommand{\hoggsay}[1]{{\color{blue} (Hogg says: #1)}}
+\newcommand{\theosay}[1]{{\color{red} (Theo says: #1)}}
+\newcommand{\jimmysay}[1]{{\color{olive} (Jimmy says: #1)}}
+
+\title{\bfseries Combining \textsl{Gaia}'s individual-CCD astrometric measurements, or:\\ A noise model  for \textsl{Gaia}'s individual-CCD astrometric measurements}
+\author{%
+\textbf{David W. Hogg} \\ CCPP \& MPIA \& CCA
+\and
+\textbf{Adrian Price-Whelan} \\ CCA
+}
+\date{\textit{draft version} --- 2026 November 22}
+\begin{document}
+\maketitle
+
+\section{Realities and truths}\label{sec:reality}
+We are expecting the ESA \textsl{Gaia} DR4 data on 2026 December 2.
+This data release is monumental; it includes data from every downlinked CCD transit of every star.
+That means that there is what we call ``epoch astrometry,'' ``epoch photometry,'' ``epoch images,'' and ``epoch spectra.''
+These epoch objects are---for our purposes---the raw data from which \textsl{Gaia} results can be reproduced or checked or extended.
+
+These objects aren't precisely raw data.
+They have been calibrated, and (in some cases) they have been debelended of overlapping sources.
+These facts aren't great for us---we aren't afraid of raw data---but for now we will treat the data products we recieve as the immutable and fundamental data.
+
+The epoch astrometry, epoch photometry, and epoch images come from a set of XX astrometric CCDs on the \textsl{Gaia} focal plane.
+This focal plane is illuminated by two fields of view (FOV) such that any star image on the focal plane might be coming from either one of two telescope FOVs.
+Under normal operations, a star, in one transit of one FOV, gets YY epoch measurements (YY epoch astrometric measurements, YY epoch photometric measurements, and YY epoch images) in a sequence with 18-second separations.
+One way to see what we are doing here is combining the YY epoch measurements into one ``transit astrometric measurement.''
+Another way to see it is developing a noise model for the epoch measurements.
+
+\section{Assumptions and choices}\label{sec:assumptions}
+\paragraph{Setup}
+Each star $i$ has $J_i$ transits in the \textsl{Gaia} DR4 data set.
+Under normal circumstances this will be delivered as $N_i\approx YY\,N_i$ epoch measurements $n$, with $1\leq n\leq N_i$.
+Nothing in what follows depends on $N_i = YY\,J_i$, but we will group the measurements $n$ into transits $j$, with $1\leq j\leq J_i$, such that each epoch measurement $n$ has an epoch $j_n$,
+and each transit $j$ has a set of measurements $n\in\set{Y}_j$.
+
+\end{document}
