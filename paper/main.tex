@@ -48,17 +48,17 @@ These objects aren't precisely raw data.
 They have been calibrated, and (in some cases) they have been debelended of overlapping sources.
 These facts aren't great for us---we aren't afraid of raw data---but for now we will treat the data products we recieve as the immutable and fundamental data.
 
-The epoch astrometry, epoch photometry, and epoch images come from a set of XX astrometric CCDs on the \textsl{Gaia} focal plane.
+The epoch astrometry, epoch photometry, and epoch images come from a set of 62 astrometric CCDs on the \textsl{Gaia} focal plane.
 This focal plane is illuminated by two fields of view (FOV) such that any star image on the focal plane might be coming from either one of two telescope FOVs.
-Under normal operations, a star, in one transit of one FOV, gets YY epoch measurements (YY epoch astrometric measurements, YY epoch photometric measurements, and YY epoch images) in a sequence with 18-second separations.
-One way to see what we are doing here is combining the YY epoch measurements into one ``transit astrometric measurement.''
+Under normal operations, a star, in one transit of one FOV, gets 9-ish epoch measurements (9 epoch astrometric measurements, 9 epoch photometric measurements, and 9 epoch images) in a sequence with 18-second separations.
+One way to see what we are doing here is combining the 9 epoch measurements into one ``transit astrometric measurement.''
 Another way to see it is developing a noise model for the epoch measurements.
 
 \section{Assumptions and choices}\label{sec:assumptions}
 \paragraph{Setup}
 Each star $i$ has $J_i$ transits in the \textsl{Gaia} DR4 data set.
-Under normal circumstances this will be delivered as $N_i\approx YY\,N_i$ epoch measurements $n$, with $1\leq n\leq N_i$.
-Nothing in what follows depends on $N_i = YY\,J_i$, but we will group the measurements $n$ into transits $j$, with $1\leq j\leq J_i$, such that each epoch measurement $n$ has an epoch $j_n$,
+Under normal circumstances this will be delivered as $N_i\approx 9\,J_i$ epoch measurements $n$, with $1\leq n\leq N_i$.
+Nothing in what follows depends on $N_i = 9\,J_i$, but we will group the measurements $n$ into transits $j$, with $1\leq j\leq J_i$, such that each epoch measurement $n$ has an epoch $j_n$,
 and each transit $j$ has a set of measurements $n\in\set{Y}_j$.
 
 \end{document}
