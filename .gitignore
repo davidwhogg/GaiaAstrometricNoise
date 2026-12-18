@@ -1,7 +1,8 @@
-.ipynb*
 *.png
 *.pdf
 cache
 credentials.txt
+.ipynb*
 *-Copy?.ipynb
+temp*
 *~
