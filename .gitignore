@@ -3,4 +3,5 @@
 *.pdf
 cache
 credentials.txt
+*-Copy?.ipynb
 *~
